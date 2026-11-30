@@ -43,6 +43,11 @@ src/data/site.config.json
 
 Use this file to update the profile, links, announcements, publications, projects, section order, and section visibility.
 
+For `/my-space/`, add entries to `src/data/my-space.json` with a unique `id`, a
+`title`, and a `description`. Upload photos and files under `public/` and
+reference them by their public paths. You can add an optional `image` with
+`src` and `alt`, or a `links` array with `label` and `href` for each link.
+
 After editing, commit and push the changes to the `main` branch. The deployed site at `https://chungkawai.com` updates from this repository.
 
 ## Development
