@@ -3,6 +3,7 @@ import Image from "next/image";
 import { NavBar } from "@/components/NavBar";
 import space from "@/data/my-space.json";
 import { siteConfig, type LinkItem } from "@/data/site";
+import { Gallery } from "./Gallery";
 import { NbaScoreboard } from "./NbaScoreboard";
 import { TravelMap } from "./TravelMap";
 
@@ -31,9 +32,15 @@ export default function MySpacePage() {
           My Space
         </h1>
         <p className="mt-4 text-lg leading-8 text-slate-600">{description}</p>
+        <nav aria-label="On this page" className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-teal-800">
+          <a href="#nba" className="underline underline-offset-4">NBA</a>
+          <a href="#travel-map" className="underline underline-offset-4">Travel Map</a>
+          <a href="#gallery" className="underline underline-offset-4">Gallery</a>
+        </nav>
 
         <NbaScoreboard />
         <TravelMap />
+        <Gallery />
 
         {entries.length > 0 && (
           <ul className="mt-10 grid gap-5 sm:grid-cols-2">

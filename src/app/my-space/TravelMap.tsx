@@ -63,7 +63,7 @@ export function TravelMap() {
 
     for (const trip of selectedTrips) {
       for (const place of trip.places) {
-        const title = `${place.city}, ${place.country}`;
+        const title = [place.name, place.country].filter(Boolean).join(", ");
         const popup = document.createElement("div");
         const heading = document.createElement("strong");
         heading.textContent = title;
@@ -77,7 +77,7 @@ export function TravelMap() {
         const marker = library.marker([place.lat, place.lng], { icon, title }).bindPopup(popup);
         marker.on("add", () => marker.getElement()?.setAttribute("aria-label", title));
         marker.addTo(layer);
-        activeMarkers.set(`${trip.id}/${place.city}`, marker);
+        activeMarkers.set(`${trip.id}/${place.name}`, marker);
         bounds.extend(marker.getLatLng());
       }
     }
@@ -127,7 +127,7 @@ export function TravelMap() {
 
         <ul className="flex flex-wrap gap-x-4 gap-y-2 p-4 sm:px-5">
           {visibleTrips.flatMap((trip) => trip.places.map((place) => {
-            const key = `${trip.id}/${place.city}`;
+            const key = `${trip.id}/${place.name}`;
             return (
               <li key={key}>
                 <button
@@ -137,7 +137,7 @@ export function TravelMap() {
                   onClick={() => markers.current.get(key)?.openPopup()}
                 >
                   <MapPin size={14} aria-hidden="true" />
-                  {place.city}
+                  {place.name}
                 </button>
               </li>
             );

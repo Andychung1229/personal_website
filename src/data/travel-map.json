@@ -3,21 +3,32 @@
     "id": "emnlp-2026",
     "label": "EMNLP 2026 trip",
     "places": [
-      { "city": "Budapest", "country": "Hungary", "lat": 47.4979, "lng": 19.0402, "note": "EMNLP 2026" },
-      { "city": "Vienna", "country": "Austria", "lat": 48.2082, "lng": 16.3738 },
-      { "city": "Prague", "country": "Czechia", "lat": 50.0755, "lng": 14.4378 },
-      { "city": "Munich", "country": "Germany", "lat": 48.1351, "lng": 11.582 },
-      { "city": "Cologne", "country": "Germany", "lat": 50.9375, "lng": 6.9603 },
-      { "city": "Berlin", "country": "Germany", "lat": 52.52, "lng": 13.405 },
-      { "city": "Istanbul", "country": "Türkiye", "lat": 41.0082, "lng": 28.9784, "note": "Return trip" }
+      { "name": "Budapest", "country": "Hungary", "lat": 47.4979, "lng": 19.0402, "note": "EMNLP 2026" },
+      { "name": "Vienna", "country": "Austria", "lat": 48.2082, "lng": 16.3738 },
+      { "name": "Prague", "country": "Czechia", "lat": 50.0755, "lng": 14.4378 },
+      { "name": "Munich", "country": "Germany", "lat": 48.1351, "lng": 11.582 },
+      { "name": "Cologne", "country": "Germany", "lat": 50.9375, "lng": 6.9603 },
+      { "name": "Berlin", "country": "Germany", "lat": 52.52, "lng": 13.405 },
+      { "name": "Istanbul", "country": "Türkiye", "lat": 41.0082, "lng": 28.9784, "note": "Return trip" }
     ]
   },
   {
     "id": "us-trip",
     "label": "US trip",
     "places": [
-      { "city": "San Diego", "country": "United States", "lat": 32.7157, "lng": -117.1611 },
-      { "city": "San Francisco", "country": "United States", "lat": 37.7749, "lng": -122.4194 }
+      { "name": "San Diego", "country": "United States", "lat": 32.7157, "lng": -117.1611 },
+      { "name": "San Francisco", "country": "United States", "lat": 37.7749, "lng": -122.4194 }
+    ]
+  },
+  {
+    "id": "asia-trips",
+    "label": "Asia trips",
+    "places": [
+      { "name": "Okinawa", "country": "Japan", "lat": 26.4794, "lng": 127.9278 },
+      { "name": "Osaka", "country": "Japan", "lat": 34.6937, "lng": 135.5023 },
+      { "name": "Mount Fuji", "country": "Japan", "lat": 35.3606, "lng": 138.7274 },
+      { "name": "Vietnam", "lat": 14.0583, "lng": 108.2772, "note": "Country-level marker" },
+      { "name": "Beijing", "country": "China", "lat": 39.9042, "lng": 116.4074 }
     ]
   }
 ]
