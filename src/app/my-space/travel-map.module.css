@@ -1,0 +1,11 @@
+.map {
+  height: clamp(20rem, 54vw, 30rem);
+  background: #e2e8f0;
+}
+
+.marker {
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #0f766e;
+  box-shadow: 0 0 0 1px #134e4a, 0 2px 5px rgb(15 23 42 / 30%);
+}

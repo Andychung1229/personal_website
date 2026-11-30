@@ -3,6 +3,8 @@ import Image from "next/image";
 import { NavBar } from "@/components/NavBar";
 import space from "@/data/my-space.json";
 import { siteConfig, type LinkItem } from "@/data/site";
+import { NbaScoreboard } from "./NbaScoreboard";
+import { TravelMap } from "./TravelMap";
 
 type SpaceEntry = {
   id: string;
@@ -30,7 +32,10 @@ export default function MySpacePage() {
         </h1>
         <p className="mt-4 text-lg leading-8 text-slate-600">{description}</p>
 
-        {entries.length > 0 ? (
+        <NbaScoreboard />
+        <TravelMap />
+
+        {entries.length > 0 && (
           <ul className="mt-10 grid gap-5 sm:grid-cols-2">
             {entries.map((entry) => (
               <li key={entry.id} className="soft-panel min-w-0 overflow-hidden rounded-2xl">
@@ -65,10 +70,6 @@ export default function MySpacePage() {
               </li>
             ))}
           </ul>
-        ) : (
-          <p className="soft-panel mt-10 max-w-2xl rounded-2xl p-6 leading-7 text-slate-600">
-            Nothing here just yet.
-          </p>
         )}
       </main>
       <footer className="mx-auto w-full max-w-6xl px-5 py-10 text-sm text-slate-500">

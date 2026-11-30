@@ -47,6 +47,8 @@ For `/my-space/`, add entries to `src/data/my-space.json` with a unique `id`, a
 `title`, and a `description`. Upload photos and files under `public/` and
 reference them by their public paths. You can add an optional `image` with
 `src` and `alt`, or a `links` array with `label` and `href` for each link.
+Update the dated NBA scores and season stats in `src/data/nba-snapshot.json`.
+Edit the city markers and trip groups in `src/data/travel-map.json`.
 
 After editing, commit and push the changes to the `main` branch. The deployed site at `https://chungkawai.com` updates from this repository.
 

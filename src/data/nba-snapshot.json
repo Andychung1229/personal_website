@@ -1,0 +1,43 @@
+{
+  "season": "2026–27",
+  "asOf": "2026-12-01",
+  "teams": [
+    {
+      "name": "San Antonio Spurs",
+      "record": "17–4",
+      "lastGame": {
+        "date": "2026-11-30",
+        "opponent": "Boston Celtics",
+        "scored": 126,
+        "allowed": 105,
+        "url": "https://www.nba.com/game/bos-vs-sas-0022600303/box-score"
+      },
+      "pointsPerGame": 116.8,
+      "reboundsPerGame": 48.1,
+      "assistsPerGame": 28.3,
+      "fieldGoalPct": 46.6,
+      "statsUrl": "https://www.basketball-reference.com/teams/SAS/2027.html"
+    },
+    {
+      "name": "Golden State Warriors",
+      "record": "11–9",
+      "lastGame": {
+        "date": "2026-11-30",
+        "opponent": "LA Clippers",
+        "scored": 105,
+        "allowed": 103,
+        "url": "https://www.nba.com/game/lac-vs-gsw-0022600310/box-score"
+      },
+      "pointsPerGame": 111.0,
+      "reboundsPerGame": 44.3,
+      "assistsPerGame": 27.6,
+      "fieldGoalPct": 44.6,
+      "statsUrl": "https://www.basketball-reference.com/teams/GSW/2027.html"
+    }
+  ],
+  "headToHead": {
+    "date": "2026-11-14",
+    "result": "Spurs 123–85 Warriors",
+    "url": "https://www.nba.com/game/gsw-vs-sas-0022600040/box-score"
+  }
+}
